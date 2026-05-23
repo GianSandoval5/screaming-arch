@@ -1,0 +1,50 @@
+{
+  "name": "@giansandoval/screaming-arch",
+  "version": "0.1.0",
+  "description": "CLI tool to generate feature-first project structures inspired by Screaming Architecture.",
+  "type": "module",
+  "bin": {
+    "screaming-arch": "./dist/index.cjs"
+  },
+  "main": "./dist/index.cjs",
+  "module": "./dist/index.js",
+  "types": "./dist/index.d.ts",
+  "exports": {
+    ".": {
+      "types": "./dist/index.d.ts",
+      "import": "./dist/index.js",
+      "require": "./dist/index.cjs"
+    },
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "dist",
+    "README.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
+    "build": "tsup src/index.ts --format cjs,esm --dts",
+    "test": "vitest",
+    "prepublishOnly": "npm run build && npm test"
+  },
+  "keywords": [
+    "screaming-architecture",
+    "clean-architecture",
+    "typescript",
+    "cli",
+    "scaffold",
+    "feature-first",
+    "react-native",
+    "architecture",
+    "ddd"
+  ],
+  "author": "Gian Sandoval",
+  "license": "MIT",
+  "devDependencies": {
+    "@types/node": "^25.9.1",
+    "tsup": "latest",
+    "typescript": "latest",
+    "vitest": "^4.1.7"
+  }
+}
