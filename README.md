@@ -4,6 +4,13 @@ A TypeScript CLI to generate feature-first project structures inspired by Scream
 
 The goal is simple: your project structure should scream the business domain first, not the framework.
 
+## Links
+
+- GitHub: [GianSandoval5/screaming-arch](https://github.com/GianSandoval5/screaming-arch)
+- Issues: [Report a bug or request a feature](https://github.com/GianSandoval5/screaming-arch/issues)
+- Author: [Gian Sandoval on LinkedIn](https://www.linkedin.com/in/giansandoval/)
+- License: [MIT License](./LICENSE)
+
 ## Installation
 
 Run it directly with npm:
@@ -118,4 +125,4 @@ npm publish --access public
 
 ## License
 
-MIT
+This project is released under the [MIT License](./LICENSE).

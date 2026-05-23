@@ -3,6 +3,14 @@
   "version": "0.1.0",
   "description": "CLI tool to generate feature-first project structures inspired by Screaming Architecture.",
   "type": "module",
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/GianSandoval5/screaming-arch.git"
+  },
+  "bugs": {
+    "url": "https://github.com/GianSandoval5/screaming-arch/issues"
+  },
+  "homepage": "https://github.com/GianSandoval5/screaming-arch#readme",
   "bin": {
     "screaming-arch": "./dist/index.cjs"
   },
@@ -22,6 +30,13 @@
     "README.md",
     "LICENSE"
   ],
+  "publishConfig": {
+    "access": "public"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "sideEffects": false,
   "scripts": {
     "dev": "tsup src/index.ts --format cjs,esm --dts --watch",
     "build": "tsup src/index.ts --format cjs,esm --dts",
@@ -39,7 +54,10 @@
     "architecture",
     "ddd"
   ],
-  "author": "Gian Sandoval",
+  "author": {
+    "name": "Gian Sandoval",
+    "url": "https://www.linkedin.com/in/giansandoval/"
+  },
   "license": "MIT",
   "devDependencies": {
     "@types/node": "^25.9.1",
